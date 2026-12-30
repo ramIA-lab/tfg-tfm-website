@@ -19,3 +19,4 @@ tfg-web.Rproj
 !/docs/defendidos/
 !/docs/about_files/
 /.quarto/
+.Rproj.user
