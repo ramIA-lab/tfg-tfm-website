@@ -299,6 +299,11 @@
   {
     "listing": "/propuestas/index.html",
     "items": [
+      "/propuestas/Financial_Contabilidad_VentaslAnalytics/financial1.html",
+      "/propuestas/Marketing_RRHHAnalytics/marketingAnalytics1.html",
+      "/propuestas/Neuromarketing/Neuromarketing3.html",
+      "/propuestas/Transporte/smartsCities1.html",
+      "/propuestas/SportAnalytics/sportAnalytics1.html",
       "/propuestas/Agricultura/AGR-01.html",
       "/propuestas/Agricultura/AGR-02.html",
       "/propuestas/Agricultura/AGR-03.html",
@@ -419,7 +424,6 @@
       "/propuestas/Financial_Contabilidad_VentaslAnalytics/FIN-18.html",
       "/propuestas/Financial_Contabilidad_VentaslAnalytics/FIN-19.html",
       "/propuestas/Financial_Contabilidad_VentaslAnalytics/FIN-20.html",
-      "/propuestas/Financial_Contabilidad_VentaslAnalytics/financial1.html",
       "/propuestas/Marketing_RRHHAnalytics/MKT-01.html",
       "/propuestas/Marketing_RRHHAnalytics/MKT-02.html",
       "/propuestas/Marketing_RRHHAnalytics/MKT-03.html",
@@ -440,7 +444,6 @@
       "/propuestas/Marketing_RRHHAnalytics/MKT-18.html",
       "/propuestas/Marketing_RRHHAnalytics/MKT-19.html",
       "/propuestas/Marketing_RRHHAnalytics/MKT-20.html",
-      "/propuestas/Marketing_RRHHAnalytics/marketingAnalytics1.html",
       "/propuestas/Neuromarketing/NM-01.html",
       "/propuestas/Neuromarketing/NM-02.html",
       "/propuestas/Neuromarketing/NM-03.html",
@@ -461,7 +464,8 @@
       "/propuestas/Neuromarketing/NM-18.html",
       "/propuestas/Neuromarketing/NM-19.html",
       "/propuestas/Neuromarketing/NM-20.html",
-      "/propuestas/Neuromarketing/Neuromarketing3.html",
+      "/propuestas/Neuromarketing/Neuromarketing2.html",
+      "/propuestas/Neuromarketing/Neuromarketing1.html",
       "/propuestas/Retail/RET-01.html",
       "/propuestas/Retail/RET-02.html",
       "/propuestas/Retail/RET-03.html",
@@ -542,8 +546,6 @@
       "/propuestas/SportAnalytics/SPO-18.html",
       "/propuestas/SportAnalytics/SPO-19.html",
       "/propuestas/SportAnalytics/SPO-20.html",
-      "/propuestas/Transporte/smartsCities1.html",
-      "/propuestas/SportAnalytics/sportAnalytics1.html",
       "/propuestas/Teconologia_CiberseguridadAnalytics/TEC-01.html",
       "/propuestas/Teconologia_CiberseguridadAnalytics/TEC-02.html",
       "/propuestas/Teconologia_CiberseguridadAnalytics/TEC-03.html",
@@ -583,9 +585,7 @@
       "/propuestas/Transporte/TRA-17.html",
       "/propuestas/Transporte/TRA-18.html",
       "/propuestas/Transporte/TRA-19.html",
-      "/propuestas/Transporte/TRA-20.html",
-      "/propuestas/Neuromarketing/Neuromarketing2.html",
-      "/propuestas/Neuromarketing/Neuromarketing1.html"
+      "/propuestas/Transporte/TRA-20.html"
     ]
   }
 ]
